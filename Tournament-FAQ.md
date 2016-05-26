@@ -1,0 +1,1 @@
+* Each game consists of 300 rounds.
